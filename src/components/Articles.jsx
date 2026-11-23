@@ -7,6 +7,26 @@ import { image } from "framer-motion/client";
 // Article data array
 const articlesData = [
   {
+    id: "articleWN-TBTWM",
+    color: "orange",
+    title: "The Blue Tsunami Within Me",
+    text: "publication with WhyNot",
+    date: "23 November 2026",
+    themes: ["politics", "capitalism", "external"],
+    external: "true",
+    redirectPath: "https://www.whynot.org.au/voice/mental-wellbeing/unfiltered-thoughts-facing-the-future/#:~:text=The%20Blue%20Tsunami%20Within%20Me",
+    image: "https://www.whynot.org.au/wp-content/uploads/2023/11/WN_Logo_NEW_Crop-2.png"
+  },{
+    id: "articleWN-TMOF",
+    color: "orange",
+    title: "Three Mothers, One Future",
+    text: "publication with WhyNot",
+    date: "23 November 2026",
+    themes: ["mother", "capitalism", "external"],
+    external: "true",
+    redirectPath: "https://www.whynot.org.au/voice/mental-wellbeing/unfiltered-thoughts-facing-the-future/#:~:text=Three%20Mothers,%20One%20Future",
+    image: "https://www.whynot.org.au/wp-content/uploads/2023/11/WN_Logo_NEW_Crop-2.png"
+  },{
     id: "articleWN-HYTYM",
     color: "orange",
     title: "Have You Thanked Your Mother?",
