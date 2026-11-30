@@ -7,6 +7,16 @@ import { image } from "framer-motion/client";
 // Article data array
 const articlesData = [
   {
+    id: "articleWN-MFH",
+    color: "orange",
+    title: "Monstrous for Home",
+    text: "publication with WhyNot",
+    date: "23 November 2026",
+    themes: ["homemaking", "capitalism", "external"],
+    external: "true",
+    redirectPath: "https://www.whynot.org.au/voice/youth-leadership/unfiltered-thoughts-housing-social/#:~:text=Monstrous%20for%20Home",
+    image: "https://www.whynot.org.au/wp-content/uploads/2023/11/WN_Logo_NEW_Crop-2.png"
+  },{
     id: "articleWN-TBTWM",
     color: "orange",
     title: "The Blue Tsunami Within Me",
